@@ -12677,7 +12677,7 @@
   "Unto our Lord Jesus Christ": "AU-b0cb9fa0dcb3",
   "With our Lord Jesus Christ": "AU-afe5bd03271d"
  },
- "clip_count": 1527,
+ "clip_count": 1545,
  "clips": {
   "AU-0039987be26f": {
    "bytes": 166390,
@@ -14227,6 +14227,24 @@
    "true_peak": -1.9,
    "voice_id": "Dj7pgiuloVNRtSboSnjm"
   },
+  "AU-0def655275a5": {
+   "bytes": 126684,
+   "chars": 98,
+   "duration_s": 7.84,
+   "file": "clips/8e066b8bf1f648c1.mp3",
+   "generated": "2026-11-29T16:41:16",
+   "id": "AU-0def655275a5",
+   "kind": "chant_verse",
+   "label": "Chant verse: The voice of the Lord is over the waters; the God of glory thunders, the Lord, over mighty waters.",
+   "lufs": -19.6,
+   "model_id": "eleven_v4",
+   "sha256": "8e066b8bf1f648c1868adc31dd9f294d006479a3c780818bbb02557eaf0abed2",
+   "site_prompt_generation": null,
+   "site_r2_key": null,
+   "text_sha256": "5972a4f29b904b986e9018d7e44e22b856baaf6f271566aa1cba39a8485a7104",
+   "true_peak": -2.01,
+   "voice_id": "Dj7pgiuloVNRtSboSnjm"
+  },
   "AU-0e23c99ba5de": {
    "bytes": 687167,
    "chars": 607,
@@ -15361,6 +15379,24 @@
    "true_peak": -1.92,
    "voice_id": "Dj7pgiuloVNRtSboSnjm"
   },
+  "AU-19dd51027e43": {
+   "bytes": 129192,
+   "chars": 106,
+   "duration_s": 8.0,
+   "file": "clips/9533435497b5b76d.mp3",
+   "generated": "2026-11-29T16:41:19",
+   "id": "AU-19dd51027e43",
+   "kind": "chant_verse",
+   "label": "Chant verse: Alleluia, alleluia. The righteous flourish like the palm tree, and become many like the cedars of Lebanon.",
+   "lufs": -19.61,
+   "model_id": "eleven_v4",
+   "sha256": "9533435497b5b76df092595c7ff567975db70abd74757ebaf960296feacc8c21",
+   "site_prompt_generation": null,
+   "site_r2_key": null,
+   "text_sha256": "aaf479a8c3561bb6400cffaddaabbd13dfd0448b1ef8dad5d6abf760a9409180",
+   "true_peak": -1.85,
+   "voice_id": "Dj7pgiuloVNRtSboSnjm"
+  },
   "AU-19dd56524d76": {
    "bytes": 106204,
    "chars": 77,
@@ -15791,6 +15827,24 @@
    "site_r2_key": null,
    "text_sha256": "5a56a333c235a9c4e68842ee41daf87d9755883288ac90c19daf230e1d077373",
    "true_peak": -2.5,
+   "voice_id": "Dj7pgiuloVNRtSboSnjm"
+  },
+  "AU-1cf7fa99b593": {
+   "bytes": 137969,
+   "chars": 98,
+   "duration_s": 8.56,
+   "file": "clips/379a080d2cce55ae.mp3",
+   "generated": "2026-11-29T16:41:22",
+   "id": "AU-1cf7fa99b593",
+   "kind": "chant_verse",
+   "label": "Chant verse: Alleluia, alleluia. O come, let us sing to the Lord; let us make a joyful noise to God our Savior!",
+   "lufs": -19.63,
+   "model_id": "eleven_v4",
+   "sha256": "379a080d2cce55aea78fa0330a70e4e69aa79bd54a8eb0e6498aa66e329124a1",
+   "site_prompt_generation": null,
+   "site_r2_key": null,
+   "text_sha256": "3bac9a0349c9a787a955793145eab5739b76b802b028a6d508e47d2be627e8a1",
+   "true_peak": -1.83,
    "voice_id": "Dj7pgiuloVNRtSboSnjm"
   },
   "AU-1cfc95d5fa1f": {
@@ -18313,6 +18367,24 @@
    "true_peak": -1.33,
    "voice_id": "Dj7pgiuloVNRtSboSnjm"
   },
+  "AU-349273b0e430": {
+   "bytes": 108712,
+   "chars": 84,
+   "duration_s": 6.72,
+   "file": "clips/1eb84d3fac6628f1.mp3",
+   "generated": "2026-11-29T16:41:24",
+   "id": "AU-349273b0e430",
+   "kind": "chant_verse",
+   "label": "Chant verse: Alleluia, alleluia. Light dawns for the righteous, and joy for the upright in heart.",
+   "lufs": -19.62,
+   "model_id": "eleven_v4",
+   "sha256": "1eb84d3fac6628f15f212afa1fa8316be79aa9df84e27c41c5ce1f1e6dd2038a",
+   "site_prompt_generation": null,
+   "site_r2_key": null,
+   "text_sha256": "7789c115f2062b274d30aed98e1b660946af23b6cf1d34b310cd67b373ad75b2",
+   "true_peak": -1.88,
+   "voice_id": "Dj7pgiuloVNRtSboSnjm"
+  },
   "AU-34aee28f01c8": {
    "bytes": 1567807,
    "chars": 1510,
@@ -18490,6 +18562,24 @@
    "site_prompt_generation": null,
    "site_r2_key": null,
    "text_sha256": "b44214b9c15bd3eaf59479ead4365e661c3428da60545c2dd028a89a446b9f5b",
+   "true_peak": -1.9,
+   "voice_id": "Dj7pgiuloVNRtSboSnjm"
+  },
+  "AU-3581eb6f2f41": {
+   "bytes": 191886,
+   "chars": 159,
+   "duration_s": 11.92,
+   "file": "clips/2042008e732ec81f.mp3",
+   "generated": "2026-11-29T16:41:27",
+   "id": "AU-3581eb6f2f41",
+   "kind": "chant_verse",
+   "label": "Chant verse: Alleluia, alleluia. Many are the afflictions of the righteous, but the Lord rescues them from them all. He keeps all the",
+   "lufs": -19.59,
+   "model_id": "eleven_v4",
+   "sha256": "2042008e732ec81f75472c317f23c9a924f59c75ab79f51a32eeb48623f504fe",
+   "site_prompt_generation": null,
+   "site_r2_key": null,
+   "text_sha256": "1060a92fd2b9043ff1519b42ae47b1d9715d7bfbbf0d66d9dd423812ec097e06",
    "true_peak": -1.9,
    "voice_id": "Dj7pgiuloVNRtSboSnjm"
   },
@@ -19085,6 +19175,24 @@
    "site_r2_key": "tts-cache/rsv-passage/el-acd9effc4249a19fad6bad405d3c6da2ee45b5168ed034100558e5e5df5ee97c.mp3",
    "text_sha256": "443676c2d5569a5568dd1145aa9901e9f8dc9fd1abfadbb829d2aaf5de20195f",
    "true_peak": -1.59,
+   "voice_id": "Dj7pgiuloVNRtSboSnjm"
+  },
+  "AU-3b0c1a4eac9b": {
+   "bytes": 99517,
+   "chars": 78,
+   "duration_s": 6.16,
+   "file": "clips/aad946c66db4ef8c.mp3",
+   "generated": "2026-11-29T16:41:29",
+   "id": "AU-3b0c1a4eac9b",
+   "kind": "chant_verse",
+   "label": "Chant verse: O come, let us sing to the Lord; let us make a joyful noise to God our Savior!",
+   "lufs": -19.61,
+   "model_id": "eleven_v4",
+   "sha256": "aad946c66db4ef8cff57fc886dfc21829888e118fe5e722ae6e2bef0886955b8",
+   "site_prompt_generation": null,
+   "site_r2_key": null,
+   "text_sha256": "fbcd13f2df71a84a912c90a3342f08b6797fada231b5147725ece8fc98dee8b8",
+   "true_peak": -3.88,
    "voice_id": "Dj7pgiuloVNRtSboSnjm"
   },
   "AU-3b304b2e8879": {
@@ -21319,6 +21427,24 @@
    "true_peak": -1.6,
    "voice_id": "Dj7pgiuloVNRtSboSnjm"
   },
+  "AU-504b5a457309": {
+   "bytes": 135461,
+   "chars": 110,
+   "duration_s": 8.4,
+   "file": "clips/35f554a6c706dcd1.mp3",
+   "generated": "2026-11-29T16:41:32",
+   "id": "AU-504b5a457309",
+   "kind": "chant_verse",
+   "label": "Chant verse: Alleluia, alleluia. Because of you we are being killed all day long, and accounted as sheep for the slaughter.",
+   "lufs": -19.62,
+   "model_id": "eleven_v4",
+   "sha256": "35f554a6c706dcd1c683ffa33a73d7a88d076ec42943b7089ec5ff779a3e2d40",
+   "site_prompt_generation": null,
+   "site_r2_key": null,
+   "text_sha256": "cbf1eedd8c9fe906cd152133ccecc978718e6a61cfc1124143188721a56110cf",
+   "true_peak": -1.86,
+   "voice_id": "Dj7pgiuloVNRtSboSnjm"
+  },
   "AU-504ebf171a2a": {
    "bytes": 84470,
    "chars": 62,
@@ -21875,6 +22001,24 @@
    "site_r2_key": null,
    "text_sha256": "9a62c4d9edd421aa4e5d953086e6d49d42469f025a06f4694e7c4c8b20f21ffb",
    "true_peak": -1.99,
+   "voice_id": "Dj7pgiuloVNRtSboSnjm"
+  },
+  "AU-569eb724f15c": {
+   "bytes": 65244,
+   "chars": 49,
+   "duration_s": 4.0,
+   "file": "clips/7ee025c7d94a63ed.mp3",
+   "generated": "2026-11-29T16:41:34",
+   "id": "AU-569eb724f15c",
+   "kind": "chant_verse",
+   "label": "Chant verse: O Lord, you cover us with favor as with a shield.",
+   "lufs": -19.62,
+   "model_id": "eleven_v4",
+   "sha256": "7ee025c7d94a63ed0a5031eea98887890650231d61e81146d5df9f4d49bca60a",
+   "site_prompt_generation": null,
+   "site_r2_key": null,
+   "text_sha256": "335229df0709cb6f01a4edf349aeb06bd46b899e22e7b01273c0bd53350c2270",
+   "true_peak": -2.01,
    "voice_id": "Dj7pgiuloVNRtSboSnjm"
   },
   "AU-56bf6524eaa0": {
@@ -25169,6 +25313,24 @@
    "site_r2_key": null,
    "text_sha256": "640df1623c407d319035fe680abaf8a9f9c8e8407dddea8bd109f6e476524144",
    "true_peak": -2.81,
+   "voice_id": "Dj7pgiuloVNRtSboSnjm"
+  },
+  "AU-7a8201de32c7": {
+   "bytes": 56049,
+   "chars": 38,
+   "duration_s": 3.44,
+   "file": "clips/b0b6f82ad62ec722.mp3",
+   "generated": "2026-11-29T16:41:35",
+   "id": "AU-7a8201de32c7",
+   "kind": "chant_verse",
+   "label": "Chant verse: Consider and answer me, O Lord my God!",
+   "lufs": -19.59,
+   "model_id": "eleven_v4",
+   "sha256": "b0b6f82ad62ec72221e2d629b66d1a51f71547107553c8b73cff166ae1f86e0d",
+   "site_prompt_generation": null,
+   "site_r2_key": null,
+   "text_sha256": "9af5e6b4dc2481a282de52437ab641320599d8e18d022b9f26e78dbbc2ecba7d",
+   "true_peak": -2.47,
    "voice_id": "Dj7pgiuloVNRtSboSnjm"
   },
   "AU-7aadf72706d8": {
@@ -31543,6 +31705,24 @@
    "true_peak": -1.86,
    "voice_id": "Dj7pgiuloVNRtSboSnjm"
   },
+  "AU-b14f75f1df24": {
+   "bytes": 119997,
+   "chars": 103,
+   "duration_s": 7.44,
+   "file": "clips/119d9add7a3d658b.mp3",
+   "generated": "2026-11-29T16:41:37",
+   "id": "AU-b14f75f1df24",
+   "kind": "chant_verse",
+   "label": "Chant verse: Alleluia, alleluia. You have set up a banner for those who fear you, that they may escape from the bow.",
+   "lufs": -19.64,
+   "model_id": "eleven_v4",
+   "sha256": "119d9add7a3d658ba83eb883d7ba854d1121e62ad531e2fb29063e6036934861",
+   "site_prompt_generation": null,
+   "site_r2_key": null,
+   "text_sha256": "f63ff827da7f3ba72993b066be8c6299e4792d6f1a80ddbe3c8a659d052b51cd",
+   "true_peak": -1.58,
+   "voice_id": "Dj7pgiuloVNRtSboSnjm"
+  },
   "AU-b150001fdd27": {
    "bytes": 106204,
    "chars": 79,
@@ -31829,6 +32009,24 @@
    "site_r2_key": null,
    "text_sha256": "26a4c5468a4bca7626489842bb9ad30df43afc3ee9329e3fe25e0158ed988aa4",
    "true_peak": -1.62,
+   "voice_id": "Dj7pgiuloVNRtSboSnjm"
+  },
+  "AU-b2db2e2d8523": {
+   "bytes": 81545,
+   "chars": 74,
+   "duration_s": 5.04,
+   "file": "clips/0a9d03c445037c42.mp3",
+   "generated": "2026-11-29T16:41:39",
+   "id": "AU-b2db2e2d8523",
+   "kind": "chant_verse",
+   "label": "Chant verse: The mouths of the righteous utter wisdom, and their tongues speak justice.",
+   "lufs": -19.61,
+   "model_id": "eleven_v4",
+   "sha256": "0a9d03c445037c4241c4e25dafb0cb79a15aca8077dcdeea10a5e1014e948780",
+   "site_prompt_generation": null,
+   "site_r2_key": null,
+   "text_sha256": "f0570f8781ff4a49480b8c35678299a445cf6f7de764f3f9ba79b94897780a15",
+   "true_peak": -1.84,
    "voice_id": "Dj7pgiuloVNRtSboSnjm"
   },
   "AU-b2e21c85b0d1": {
@@ -32585,6 +32783,24 @@
    "site_r2_key": null,
    "text_sha256": "5197fb8d1da004ebd448154846b96aea73873012be9f99bc10d5494a53bff437",
    "true_peak": -1.92,
+   "voice_id": "Dj7pgiuloVNRtSboSnjm"
+  },
+  "AU-ba221f59de03": {
+   "bytes": 168898,
+   "chars": 135,
+   "duration_s": 10.48,
+   "file": "clips/cd95b3ed68c7746e.mp3",
+   "generated": "2026-11-29T16:41:42",
+   "id": "AU-ba221f59de03",
+   "kind": "chant_verse",
+   "label": "Chant verse: Alleluia, alleluia. The Lord is God, and he has given us light. Bind the festal procession with branches, up to the horn",
+   "lufs": -19.62,
+   "model_id": "eleven_v4",
+   "sha256": "cd95b3ed68c7746e2641ab2f28061f30f03ecb2d8fa9f06b9c5d38441931edcb",
+   "site_prompt_generation": null,
+   "site_r2_key": null,
+   "text_sha256": "00632a2a305445be51295e3c27429aac7011bb9e008c542234c1a805d0d00ab4",
+   "true_peak": -1.09,
    "voice_id": "Dj7pgiuloVNRtSboSnjm"
   },
   "AU-ba6976870d4f": {
@@ -33755,6 +33971,24 @@
    "site_r2_key": null,
    "text_sha256": "c68a3257133b394f8af7eb6bd07178feb0d5121741c4d723accd81dbcc439f32",
    "true_peak": -1.97,
+   "voice_id": "Dj7pgiuloVNRtSboSnjm"
+  },
+  "AU-c59d42bae395": {
+   "bytes": 80291,
+   "chars": 83,
+   "duration_s": 4.96,
+   "file": "clips/ebb351e2492e91f7.mp3",
+   "generated": "2026-11-29T16:41:44",
+   "id": "AU-c59d42bae395",
+   "kind": "chant_verse",
+   "label": "Chant verse: You have set up a banner for those who fear you, that they may escape from the bow.",
+   "lufs": -19.59,
+   "model_id": "eleven_v4",
+   "sha256": "ebb351e2492e91f73aa76554282ba88a36afca02fb7383aa050a59ea563c1866",
+   "site_prompt_generation": null,
+   "site_r2_key": null,
+   "text_sha256": "6ed7c05a2394ef593e6f6e37ab53d7c7518f85adf50036cf7f3029d35107dded",
+   "true_peak": -2.38,
    "voice_id": "Dj7pgiuloVNRtSboSnjm"
   },
   "AU-c5acefcc2918": {
@@ -37501,6 +37735,24 @@
    "true_peak": -1.92,
    "voice_id": "Dj7pgiuloVNRtSboSnjm"
   },
+  "AU-e7f991c51770": {
+   "bytes": 72767,
+   "chars": 63,
+   "duration_s": 4.48,
+   "file": "clips/cade90a338b0d61d.mp3",
+   "generated": "2026-11-29T16:41:46",
+   "id": "AU-e7f991c51770",
+   "kind": "chant_verse",
+   "label": "Chant verse: Our help is in the name of the Lord, who made heaven and earth.",
+   "lufs": -19.61,
+   "model_id": "eleven_v4",
+   "sha256": "cade90a338b0d61db6ada19e2a37a5a7c2850e174ba4bf3fe0bf34d3782d8e42",
+   "site_prompt_generation": null,
+   "site_r2_key": null,
+   "text_sha256": "4efdea5f053db6cec1fab40778ba127b7414d7245c37bc49cce5fd7c936bf895",
+   "true_peak": -1.3,
+   "voice_id": "Dj7pgiuloVNRtSboSnjm"
+  },
   "AU-e80b552a0c13": {
    "bytes": 84470,
    "chars": 71,
@@ -37949,6 +38201,24 @@
    "site_r2_key": null,
    "text_sha256": "8d319014c564b576a409bda363baee095f8f33bd951e14289cfd3d7cfd3027f2",
    "true_peak": -1.89,
+   "voice_id": "Dj7pgiuloVNRtSboSnjm"
+  },
+  "AU-ec466981fef4": {
+   "bytes": 95755,
+   "chars": 83,
+   "duration_s": 5.92,
+   "file": "clips/aedb4eb60613ba98.mp3",
+   "generated": "2026-11-29T16:41:48",
+   "id": "AU-ec466981fef4",
+   "kind": "chant_verse",
+   "label": "Chant verse: O Lord, I love the house in which you dwell, and the place where your glory abides.",
+   "lufs": -19.6,
+   "model_id": "eleven_v4",
+   "sha256": "aedb4eb60613ba982186b86c815e6075936e5cc14a90f496537481dc50b90599",
+   "site_prompt_generation": null,
+   "site_r2_key": null,
+   "text_sha256": "53b38f7b23d45b1a5381df415aaf8a144f29f7bcb245f981fae0d62d645dd7a7",
+   "true_peak": -2.91,
    "voice_id": "Dj7pgiuloVNRtSboSnjm"
   },
   "AU-ec5de03db1cc": {
@@ -38923,6 +39193,24 @@
    "true_peak": -1.97,
    "voice_id": "Dj7pgiuloVNRtSboSnjm"
   },
+  "AU-f40f4b840160": {
+   "bytes": 142985,
+   "chars": 114,
+   "duration_s": 8.88,
+   "file": "clips/f20a40c061439b55.mp3",
+   "generated": "2026-11-29T16:41:51",
+   "id": "AU-f40f4b840160",
+   "kind": "chant_verse",
+   "label": "Chant verse: Alleluia, alleluia. You will make them princes in all the earth. Your name shall be remembered in all generations.",
+   "lufs": -19.61,
+   "model_id": "eleven_v4",
+   "sha256": "f20a40c061439b55d383055e83c41acd741a964071005466dae130d3b4fb143c",
+   "site_prompt_generation": null,
+   "site_r2_key": null,
+   "text_sha256": "1de3d7b0bf204937568b465119103ff87220f409cade2ddd2486aebcbf189cc0",
+   "true_peak": -1.86,
+   "voice_id": "Dj7pgiuloVNRtSboSnjm"
+  },
   "AU-f41dd27db7dd": {
    "bytes": 153434,
    "chars": 133,
@@ -39463,6 +39751,24 @@
    "true_peak": -1.92,
    "voice_id": "Dj7pgiuloVNRtSboSnjm"
   },
+  "AU-f9299cf860bd": {
+   "bytes": 125430,
+   "chars": 95,
+   "duration_s": 7.76,
+   "file": "clips/6291ce2fe45e6e38.mp3",
+   "generated": "2026-11-29T16:41:54",
+   "id": "AU-f9299cf860bd",
+   "kind": "chant_verse",
+   "label": "Chant verse: My heart is steadfast, O God, my heart is steadfast; I will sing and make melody with my glory.",
+   "lufs": -19.6,
+   "model_id": "eleven_v4",
+   "sha256": "6291ce2fe45e6e38641ecb3689c9c5312c475510a8f057654affd31e34800afc",
+   "site_prompt_generation": null,
+   "site_r2_key": null,
+   "text_sha256": "4dc620ea8d210257fddb8647e70bb4f488c671f371b3073779be9271200e4f07",
+   "true_peak": -2.31,
+   "voice_id": "Dj7pgiuloVNRtSboSnjm"
+  },
   "AU-f9a0f7921317": {
    "bytes": 152180,
    "chars": 115,
@@ -39895,6 +40201,24 @@
    "true_peak": -1.65,
    "voice_id": "Dj7pgiuloVNRtSboSnjm"
   },
+  "AU-fdd601d1dc7a": {
+   "bytes": 79037,
+   "chars": 72,
+   "duration_s": 4.88,
+   "file": "clips/fec391636903a358.mp3",
+   "generated": "2026-11-29T16:41:55",
+   "id": "AU-fdd601d1dc7a",
+   "kind": "chant_verse",
+   "label": "Chant verse: Let their table be a trap for them, a retribution and a stumbling block.",
+   "lufs": -19.59,
+   "model_id": "eleven_v4",
+   "sha256": "fec391636903a35835cac302dde2db0481ff0b5cd2ffa93b31251237a2647b66",
+   "site_prompt_generation": null,
+   "site_r2_key": null,
+   "text_sha256": "f32cc2ba934024e1c51c1836ba3ed56a8be88bfee88743e7910317eda85e4a33",
+   "true_peak": -2.34,
+   "voice_id": "Dj7pgiuloVNRtSboSnjm"
+  },
   "AU-fdf5f6879a26": {
    "bytes": 586021,
    "chars": 541,
@@ -40173,7 +40497,7 @@
   "note": "chapter-and-verse announcement clips are intentionally not published (owner decision 2026-10-25)",
   "with_intro_clip": 2490
  },
- "generated": "2026-11-29T10:17:11",
+ "generated": "2026-11-29T16:42:43",
  "gospel_captions": [
   "AU-0260cc85db42",
   "AU-02edaa34423b",
@@ -40302,6 +40626,6 @@
   "AU-ff442fa4eece"
  ],
  "schema": "liturgical-audio/1.0",
- "total_bytes": 471925846,
+ "total_bytes": 473943265,
  "voice_id": "Dj7pgiuloVNRtSboSnjm"
 }
