@@ -12693,7 +12693,7 @@
   "Unto our Lord Jesus Christ": "AU-b0cb9fa0dcb3",
   "With our Lord Jesus Christ": "AU-afe5bd03271d"
  },
- "clip_count": 1592,
+ "clip_count": 1593,
  "clips": {
   "AU-0039987be26f": {
    "bytes": 166390,
@@ -41350,6 +41350,24 @@
    "text_sha256": "a56c2b3ae7e9b19ef16099b0d7ac908cb0fdc677d81814f664afa8bf8cfdb6dd",
    "true_peak": -2.23,
    "voice_id": "Dj7pgiuloVNRtSboSnjm"
+  },
+  "AU-9454d1c66afd": {
+   "id": "AU-9454d1c66afd",
+   "file": "clips/747aeab7d9dca275.mp3",
+   "sha256": "747aeab7d9dca275c0faaeff6fdfca6c5ca896a2f853388fecef83f03dc97d9b",
+   "bytes": 145910,
+   "duration_s": 9.04,
+   "kind": "chant_verse",
+   "label": "Chant verse: Let the faithful exult in glory; let them sing for joy on their couches. Let the high praises of God be in their throats",
+   "chars": 121,
+   "text_sha256": "500a02a2dc6b59a04f81c312b4a178161dfebb794dcd9f5161a59f7796117128",
+   "site_r2_key": null,
+   "site_prompt_generation": null,
+   "lufs": -19.62,
+   "true_peak": -1.91,
+   "voice_id": "Dj7pgiuloVNRtSboSnjm",
+   "model_id": "eleven_v4",
+   "generated": "2026-12-10T11:07:12"
   }
  },
  "coverage": {
@@ -41504,6 +41522,6 @@
   "AU-ff442fa4eece"
  ],
  "schema": "liturgical-audio/1.0",
- "total_bytes": 478050042,
+ "total_bytes": 478195952,
  "voice_id": "Dj7pgiuloVNRtSboSnjm"
 }
