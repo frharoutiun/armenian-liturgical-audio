@@ -12693,7 +12693,7 @@
   "Unto our Lord Jesus Christ": "AU-b0cb9fa0dcb3",
   "With our Lord Jesus Christ": "AU-afe5bd03271d"
  },
- "clip_count": 1616,
+ "clip_count": 1618,
  "clips": {
   "AU-0039987be26f": {
    "bytes": 166390,
@@ -30389,6 +30389,24 @@
    "true_peak": -1.85,
    "voice_id": "Dj7pgiuloVNRtSboSnjm"
   },
+  "AU-9fd561920bd5": {
+   "bytes": 260849,
+   "chars": 213,
+   "duration_s": 16.24,
+   "file": "clips/25c47cced7ff7ce1.mp3",
+   "generated": "2026-12-22T17:45:51",
+   "id": "AU-9fd561920bd5",
+   "kind": "chant_verse",
+   "label": "Chant verse: Al-le-LOO-ya, al-le-LOO-ya. Arise, O Lord my God, at the command that you commanded; and let the assemblies of peoples g",
+   "lufs": -19.59,
+   "model_id": "eleven_v4",
+   "sha256": "25c47cced7ff7ce14dfb2ef422724c2ad00e25a5359acf599c0b410e9209e9a7",
+   "site_prompt_generation": null,
+   "site_r2_key": null,
+   "text_sha256": "835d5b2df7819f0368896277542abdc236a53581cd81dc1a411c25c5daaf5438",
+   "true_peak": -1.82,
+   "voice_id": "Dj7pgiuloVNRtSboSnjm"
+  },
   "AU-a012062d1def": {
    "bytes": 104950,
    "chars": 85,
@@ -39749,6 +39767,24 @@
    "true_peak": -1.79,
    "voice_id": "Dj7pgiuloVNRtSboSnjm"
   },
+  "AU-eebe1594ac0c": {
+   "bytes": 149672,
+   "chars": 121,
+   "duration_s": 9.28,
+   "file": "clips/318216ceacfcba6b.mp3",
+   "generated": "2026-12-22T17:45:55",
+   "id": "AU-eebe1594ac0c",
+   "kind": "chant_verse",
+   "label": "Chant verse: Al-le-LOO-ya, al-le-LOO-ya. For it is attested of him, “You are a priest forever, according to the order of Melchizedek.",
+   "lufs": -19.61,
+   "model_id": "eleven_v4",
+   "sha256": "318216ceacfcba6b9420feae27f5af552a7ab2885721484b15e8b7633aac702b",
+   "site_prompt_generation": null,
+   "site_r2_key": null,
+   "text_sha256": "e9ccb49be2149941223c90c64a48efac7b7742ff6114a45dab1f9fa80be7808f",
+   "true_peak": -1.86,
+   "voice_id": "Dj7pgiuloVNRtSboSnjm"
+  },
   "AU-eed3889c7ead": {
    "bytes": 130446,
    "chars": 105,
@@ -41791,7 +41827,7 @@
   "note": "chapter-and-verse announcement clips are intentionally not published (owner decision 2026-10-25)",
   "with_intro_clip": 2490
  },
- "generated": "2026-12-22T16:42:15",
+ "generated": "2026-12-22T17:46:06",
  "gospel_captions": [
   "AU-0260cc85db42",
   "AU-02edaa34423b",
@@ -41936,6 +41972,6 @@
   "AU-ff442fa4eece"
  ],
  "schema": "liturgical-audio/1.0",
- "total_bytes": 481972356,
+ "total_bytes": 482382877,
  "voice_id": "Dj7pgiuloVNRtSboSnjm"
 }
