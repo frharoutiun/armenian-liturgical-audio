@@ -12693,7 +12693,7 @@
   "Unto our Lord Jesus Christ": "AU-b0cb9fa0dcb3",
   "With our Lord Jesus Christ": "AU-afe5bd03271d"
  },
- "clip_count": 1593,
+ "clip_count": 1616,
  "clips": {
   "AU-0039987be26f": {
    "bytes": 166390,
@@ -15593,6 +15593,24 @@
    "true_peak": -1.95,
    "voice_id": "Dj7pgiuloVNRtSboSnjm"
   },
+  "AU-1a68933c601f": {
+   "bytes": 145910,
+   "chars": 122,
+   "duration_s": 9.04,
+   "file": "clips/9a30a24cf336e7e0.mp3",
+   "generated": "2026-12-22T16:40:29",
+   "id": "AU-1a68933c601f",
+   "kind": "chant_verse",
+   "label": "Chant verse: Al-le-LOO-ya, al-le-LOO-ya. Blessed is the one who comes in the name of the Lord. We bless you from the house of the Lor",
+   "lufs": -19.61,
+   "model_id": "eleven_v4",
+   "sha256": "9a30a24cf336e7e029794ae8148ea3fa3f9709cb9b5aba03bcb7826ec84d26f9",
+   "site_prompt_generation": null,
+   "site_r2_key": null,
+   "text_sha256": "af6b7db2c3a37533b0b343ed1fdce0a16027415e8312818ffd86122456d79837",
+   "true_peak": -1.84,
+   "voice_id": "Dj7pgiuloVNRtSboSnjm"
+  },
   "AU-1a8afc10cdf9": {
    "bytes": 183945,
    "chars": 144,
@@ -17717,6 +17735,24 @@
    "true_peak": -1.88,
    "voice_id": "Dj7pgiuloVNRtSboSnjm"
   },
+  "AU-2ca16c0b7a04": {
+   "bytes": 229084,
+   "chars": 201,
+   "duration_s": 14.24,
+   "file": "clips/cba3899539d00040.mp3",
+   "generated": "2026-12-22T16:40:33",
+   "id": "AU-2ca16c0b7a04",
+   "kind": "chant_verse",
+   "label": "Chant verse: Al-le-LOO-ya, al-le-LOO-ya. You have set up a banner for those who fear you, to rally to it out of bowshot. Give victory",
+   "lufs": -19.6,
+   "model_id": "eleven_v4",
+   "sha256": "cba3899539d000404c978a4758067cb01b65658d4e0105eab976d35222687096",
+   "site_prompt_generation": null,
+   "site_r2_key": null,
+   "text_sha256": "6085edbc9421e14db6447795992c3d018bfc08db692c3be9e05d373a8cdce827",
+   "true_peak": -1.86,
+   "voice_id": "Dj7pgiuloVNRtSboSnjm"
+  },
   "AU-2cc3b6c2e3f0": {
    "bytes": 35569,
    "chars": 34,
@@ -18165,6 +18201,24 @@
    "site_r2_key": null,
    "text_sha256": "a18e0bdda5e804e3ada2abdff9505e0e09fce63e605e477a6f556958997b4bb5",
    "true_peak": -2.37,
+   "voice_id": "Dj7pgiuloVNRtSboSnjm"
+  },
+  "AU-2fbd74809cfb": {
+   "bytes": 160957,
+   "chars": 138,
+   "duration_s": 10.0,
+   "file": "clips/15e6f2a26aaecc53.mp3",
+   "generated": "2026-12-22T16:40:37",
+   "id": "AU-2fbd74809cfb",
+   "kind": "chant_verse",
+   "label": "Chant verse: Al-le-LOO-ya, al-le-LOO-ya. You will make them princes over all the earth, and your name will be remembered in all gener",
+   "lufs": -19.6,
+   "model_id": "eleven_v4",
+   "sha256": "15e6f2a26aaecc53383fb8768f7c1b642d617f7ce828a9d1094a664e4bf72602",
+   "site_prompt_generation": null,
+   "site_r2_key": null,
+   "text_sha256": "c1e3d1374c8dcfc234cec00660900124f408ffb571cf988c3cf28fb36428a30d",
+   "true_peak": -1.83,
    "voice_id": "Dj7pgiuloVNRtSboSnjm"
   },
   "AU-305b0a0cb2d3": {
@@ -18725,6 +18779,24 @@
    "true_peak": -3.91,
    "voice_id": "Dj7pgiuloVNRtSboSnjm"
   },
+  "AU-351e9d113c59": {
+   "bytes": 300555,
+   "chars": 249,
+   "duration_s": 18.72,
+   "file": "clips/2a460be26f8f4893.mp3",
+   "generated": "2026-12-22T16:40:42",
+   "id": "AU-351e9d113c59",
+   "kind": "chant_verse",
+   "label": "Chant verse: Al-le-LOO-ya, al-le-LOO-ya. The Forerunner John, trembling, worshiped from womb to womb; he became a servant of the Word",
+   "lufs": -19.61,
+   "model_id": "eleven_v4",
+   "sha256": "2a460be26f8f48931b093cf3a037f4d96e10c2b8246d794ea09fe2763a67738d",
+   "site_prompt_generation": null,
+   "site_r2_key": null,
+   "text_sha256": "ca4c2530847a2175ac7927423412d61e69e8c25ec6af6e5e33ec7741de8bc210",
+   "true_peak": -1.83,
+   "voice_id": "Dj7pgiuloVNRtSboSnjm"
+  },
   "AU-353da9a057c9": {
    "bytes": 172660,
    "chars": 122,
@@ -18993,6 +19065,24 @@
    "site_r2_key": null,
    "text_sha256": "d6e1155dfb284defdb427e6c6ac920ce11941be62d29c14a33aa400aceaea7d4",
    "true_peak": -3.75,
+   "voice_id": "Dj7pgiuloVNRtSboSnjm"
+  },
+  "AU-3722371cf297": {
+   "bytes": 181437,
+   "chars": 173,
+   "duration_s": 11.28,
+   "file": "clips/878d2791f50d33a1.mp3",
+   "generated": "2026-12-22T16:40:46",
+   "id": "AU-3722371cf297",
+   "kind": "chant_verse",
+   "label": "Chant verse: You have set up a banner for those who fear you, to rally to it out of bowshot. Give victory with your right hand, and a",
+   "lufs": -19.63,
+   "model_id": "eleven_v4",
+   "sha256": "878d2791f50d33a14ac81c4b7b429a8a32f4881dd107b74ece4ee2bbbde0f78b",
+   "site_prompt_generation": null,
+   "site_r2_key": null,
+   "text_sha256": "7be87f6b9c972f10a6e72b78c59381f7946fd27944f49c80962ce66b8a8ca9f9",
+   "true_peak": -2.41,
    "voice_id": "Dj7pgiuloVNRtSboSnjm"
   },
   "AU-37322dd30396": {
@@ -19859,6 +19949,24 @@
    "true_peak": -1.84,
    "voice_id": "Dj7pgiuloVNRtSboSnjm"
   },
+  "AU-3f8bcf7dadbd": {
+   "bytes": 188124,
+   "chars": 153,
+   "duration_s": 11.68,
+   "file": "clips/d13b8125311fd9ee.mp3",
+   "generated": "2026-12-22T16:40:50",
+   "id": "AU-3f8bcf7dadbd",
+   "kind": "chant_verse",
+   "label": "Chant verse: Al-le-LOO-ya, al-le-LOO-ya. The Lord swore to David a sure oath from which he will not turn back: One of the sons of you",
+   "lufs": -19.6,
+   "model_id": "eleven_v4",
+   "sha256": "d13b8125311fd9ee9d22f6ebf72583938245c8d92c985533523fa53844a92201",
+   "site_prompt_generation": null,
+   "site_r2_key": null,
+   "text_sha256": "ce54f6d974508981900573eee5479e11503fe17aaefe08d539700c006521bdfe",
+   "true_peak": -1.9,
+   "voice_id": "Dj7pgiuloVNRtSboSnjm"
+  },
   "AU-3f8f8f913446": {
    "bytes": 159703,
    "chars": 121,
@@ -20577,6 +20685,24 @@
    "site_r2_key": null,
    "text_sha256": "c86cd8b9b5a1562e1df96586c45497b78e5b1abe0780129cd77e468335ee397e",
    "true_peak": -2.84,
+   "voice_id": "Dj7pgiuloVNRtSboSnjm"
+  },
+  "AU-46c3150d86ab": {
+   "bytes": 263357,
+   "chars": 209,
+   "duration_s": 16.4,
+   "file": "clips/23cda2dc8343231a.mp3",
+   "generated": "2026-12-22T16:40:55",
+   "id": "AU-46c3150d86ab",
+   "kind": "chant_verse",
+   "label": "Chant verse: Al-le-LOO-ya, al-le-LOO-ya. Strengthened by the Holy Spirit, holy Stephen, chosen from the womb, a true witness, a lover",
+   "lufs": -19.6,
+   "model_id": "eleven_v4",
+   "sha256": "23cda2dc8343231aca42c0bfb83651ee9f4ca710fbdd2c3138d648d9e34dd0f2",
+   "site_prompt_generation": null,
+   "site_r2_key": null,
+   "text_sha256": "c5d7b01d17ae35505eff5c2f695484195059096a835a98400ebbeffce3a3389c",
+   "true_peak": -1.85,
    "voice_id": "Dj7pgiuloVNRtSboSnjm"
   },
   "AU-46d608955dc5": {
@@ -22829,6 +22955,24 @@
    "true_peak": -2.26,
    "voice_id": "Dj7pgiuloVNRtSboSnjm"
   },
+  "AU-5cb200271c5e": {
+   "bytes": 114981,
+   "chars": 103,
+   "duration_s": 7.12,
+   "file": "clips/1d6a2fc1537b6170.mp3",
+   "generated": "2026-12-22T16:40:58",
+   "id": "AU-5cb200271c5e",
+   "kind": "chant_verse",
+   "label": "Chant verse: You have caused the land to quake; you have torn it open; repair the cracks in it, for it is tottering.",
+   "lufs": -19.59,
+   "model_id": "eleven_v4",
+   "sha256": "1d6a2fc1537b6170e9c93afc57b4a903bd62deb1f9bafc7e2bf3fd9d9ce7b4b6",
+   "site_prompt_generation": null,
+   "site_r2_key": null,
+   "text_sha256": "734f81d985478617fe9a6b2e4d257afb07601d7c81dc052d92c8716a3e80ab37",
+   "true_peak": -2.91,
+   "voice_id": "Dj7pgiuloVNRtSboSnjm"
+  },
   "AU-5cd6bbb6f99d": {
    "bytes": 97009,
    "chars": 102,
@@ -23115,6 +23259,24 @@
    "site_r2_key": null,
    "text_sha256": "2d0d53bcae7d8628f7b459bb7bb6ddcf95c80e4e92d4cb6ee8b04221c1ac0bd1",
    "true_peak": -2.03,
+   "voice_id": "Dj7pgiuloVNRtSboSnjm"
+  },
+  "AU-5f91bc53ae3b": {
+   "bytes": 201917,
+   "chars": 161,
+   "duration_s": 12.56,
+   "file": "clips/3fea97530f0ae740.mp3",
+   "generated": "2026-12-22T16:41:01",
+   "id": "AU-5f91bc53ae3b",
+   "kind": "chant_verse",
+   "label": "Chant verse: Hear, O Lord, my voice with which I cry; have mercy on me and hear me, for my heart has listened to you, and my face has",
+   "lufs": -19.62,
+   "model_id": "eleven_v4",
+   "sha256": "3fea97530f0ae7406af92df14b376af8eceffbd666449add5fd3cab6f90c39f0",
+   "site_prompt_generation": null,
+   "site_r2_key": null,
+   "text_sha256": "bd836907ba87a4b8c766f69f9c81cad4577fb347c2d78b518361a99b34e6b45f",
+   "true_peak": -1.79,
    "voice_id": "Dj7pgiuloVNRtSboSnjm"
   },
   "AU-602a35f1181e": {
@@ -23511,6 +23673,24 @@
    "site_r2_key": null,
    "text_sha256": "12d10a3c69c6ad531b122e79df37ba1e59f854659ec0f40423318055a58aca5c",
    "true_peak": -1.82,
+   "voice_id": "Dj7pgiuloVNRtSboSnjm"
+  },
+  "AU-62e38d81a3f2": {
+   "bytes": 70260,
+   "chars": 68,
+   "duration_s": 4.32,
+   "file": "clips/a7a955f56da85030.mp3",
+   "generated": "2026-12-22T16:41:03",
+   "id": "AU-62e38d81a3f2",
+   "kind": "chant_verse",
+   "label": "Chant verse: Precious in the sight of the Lord is the death of his faithful ones.",
+   "lufs": -19.62,
+   "model_id": "eleven_v4",
+   "sha256": "a7a955f56da85030546a216b62c0c4a02b5e7aca2365e7b849b83a3f5e5dc7ed",
+   "site_prompt_generation": null,
+   "site_r2_key": null,
+   "text_sha256": "8744bc7762d1ee40d3a6801dd62c00f53526b643f3fbc11f5bc46024a0ef1d43",
+   "true_peak": -1.91,
    "voice_id": "Dj7pgiuloVNRtSboSnjm"
   },
   "AU-63346ff494ac": {
@@ -27293,6 +27473,24 @@
    "true_peak": -1.92,
    "voice_id": "Dj7pgiuloVNRtSboSnjm"
   },
+  "AU-874e1e820f8d": {
+   "bytes": 155941,
+   "chars": 126,
+   "duration_s": 9.68,
+   "file": "clips/7b7817aeba4b3781.mp3",
+   "generated": "2026-12-22T16:41:06",
+   "id": "AU-874e1e820f8d",
+   "kind": "chant_verse",
+   "label": "Chant verse: Al-le-LOO-ya, al-le-LOO-ya. Let the saints boast in glory and rejoice in their rest, and let them exalt God with their m",
+   "lufs": -19.6,
+   "model_id": "eleven_v4",
+   "sha256": "7b7817aeba4b37812324adf98d78424a24c0efb1c9a8c9a2be08ec7cc394b9f8",
+   "site_prompt_generation": null,
+   "site_r2_key": null,
+   "text_sha256": "1d575e5afebd44964d235a90bea3ac12fff03c399487aaadc8103d3044e8059c",
+   "true_peak": -1.91,
+   "voice_id": "Dj7pgiuloVNRtSboSnjm"
+  },
   "AU-87570380f3fa": {
    "bytes": 43510,
    "chars": 40,
@@ -28895,6 +29093,24 @@
    "true_peak": -1.89,
    "voice_id": "Dj7pgiuloVNRtSboSnjm"
   },
+  "AU-944c65207977": {
+   "bytes": 121251,
+   "chars": 101,
+   "duration_s": 7.52,
+   "file": "clips/799193fcc733447f.mp3",
+   "generated": "2026-12-22T16:41:08",
+   "id": "AU-944c65207977",
+   "kind": "chant_verse",
+   "label": "Chant verse: God has laid its foundation forever. We have received your mercy, O God, in the midst of your people.",
+   "lufs": -19.62,
+   "model_id": "eleven_v4",
+   "sha256": "799193fcc733447fac980708084d263fddc2d442deef0f93412611af27f4dcd1",
+   "site_prompt_generation": null,
+   "site_r2_key": null,
+   "text_sha256": "e481182babcf64630f18ef37dfa3ccebafdfae121d7dcb620701bf31b8ad4f59",
+   "true_peak": -1.6,
+   "voice_id": "Dj7pgiuloVNRtSboSnjm"
+  },
   "AU-94507079fec4": {
    "bytes": 67752,
    "chars": 48,
@@ -28911,6 +29127,24 @@
    "site_r2_key": null,
    "text_sha256": "05749d33c3fc561b600a669b150c17d81c1b06b8ae90b887f435187a716390a7",
    "true_peak": -1.96,
+   "voice_id": "Dj7pgiuloVNRtSboSnjm"
+  },
+  "AU-9454d1c66afd": {
+   "bytes": 145910,
+   "chars": 121,
+   "duration_s": 9.04,
+   "file": "clips/747aeab7d9dca275.mp3",
+   "generated": "2026-12-10T11:07:12",
+   "id": "AU-9454d1c66afd",
+   "kind": "chant_verse",
+   "label": "Chant verse: Let the faithful exult in glory; let them sing for joy on their couches. Let the high praises of God be in their throats",
+   "lufs": -19.62,
+   "model_id": "eleven_v4",
+   "sha256": "747aeab7d9dca275c0faaeff6fdfca6c5ca896a2f853388fecef83f03dc97d9b",
+   "site_prompt_generation": null,
+   "site_r2_key": null,
+   "text_sha256": "500a02a2dc6b59a04f81c312b4a178161dfebb794dcd9f5161a59f7796117128",
+   "true_peak": -1.91,
    "voice_id": "Dj7pgiuloVNRtSboSnjm"
   },
   "AU-94589e30f334": {
@@ -29955,6 +30189,24 @@
    "site_r2_key": null,
    "text_sha256": "05863afbd58e7f1d623a2e4b6a9c3d0d2a7dc108d3561912b587d05df5bb7fd4",
    "true_peak": -1.93,
+   "voice_id": "Dj7pgiuloVNRtSboSnjm"
+  },
+  "AU-9d8affb05a9f": {
+   "bytes": 131700,
+   "chars": 100,
+   "duration_s": 8.16,
+   "file": "clips/3105e4a7566d79a3.mp3",
+   "generated": "2026-12-22T16:41:12",
+   "id": "AU-9d8affb05a9f",
+   "kind": "chant_verse",
+   "label": "Chant verse: Al-le-LOO-ya, al-le-LOO-ya. Let the faithful exult in glory; let them sing for joy on their couches.",
+   "lufs": -19.61,
+   "model_id": "eleven_v4",
+   "sha256": "3105e4a7566d79a3bfb82396fa7853c9a14d7c7aa0edb697de03eb4413bb7a2c",
+   "site_prompt_generation": null,
+   "site_r2_key": null,
+   "text_sha256": "33f1ef6b917994d0f5be9dbc2d3f211c75ccdead7150d59bac14b76a244544df",
+   "true_peak": -1.8,
    "voice_id": "Dj7pgiuloVNRtSboSnjm"
   },
   "AU-9dc42c9b9535": {
@@ -32081,6 +32333,24 @@
    "true_peak": -1.77,
    "voice_id": "Dj7pgiuloVNRtSboSnjm"
   },
+  "AU-aef0a6e44269": {
+   "bytes": 150926,
+   "chars": 116,
+   "duration_s": 9.36,
+   "file": "clips/9cb8d5e8328ff1c5.mp3",
+   "generated": "2026-12-22T16:41:14",
+   "id": "AU-aef0a6e44269",
+   "kind": "chant_verse",
+   "label": "Chant verse: Al-le-LOO-ya, al-le-LOO-ya. How beloved are your dwellings, Lord of hosts; my soul longs and faints for your courts.",
+   "lufs": -19.63,
+   "model_id": "eleven_v4",
+   "sha256": "9cb8d5e8328ff1c571358eea05117bcdecf00d0a15595ea083cc4f6e02fb018f",
+   "site_prompt_generation": null,
+   "site_r2_key": null,
+   "text_sha256": "83aab845a0a48cc7a65bdd7b1c83775dacc58c0255455ab58a5a42106e050d9b",
+   "true_peak": -1.88,
+   "voice_id": "Dj7pgiuloVNRtSboSnjm"
+  },
   "AU-af40029f6d79": {
    "bytes": 118743,
    "chars": 93,
@@ -33125,6 +33395,24 @@
    "true_peak": -1.93,
    "voice_id": "Dj7pgiuloVNRtSboSnjm"
   },
+  "AU-b7674c7a39d3": {
+   "bytes": 107458,
+   "chars": 84,
+   "duration_s": 6.64,
+   "file": "clips/742fef6c59b5d9c2.mp3",
+   "generated": "2026-12-22T16:41:16",
+   "id": "AU-b7674c7a39d3",
+   "kind": "chant_verse",
+   "label": "Chant verse: And my enemy will say, “I have prevailed”; my foes will rejoice because I am shaken.",
+   "lufs": -19.59,
+   "model_id": "eleven_v4",
+   "sha256": "742fef6c59b5d9c21f095c3db199b489414d1ce32fc8bed42a275b82229f23f3",
+   "site_prompt_generation": null,
+   "site_r2_key": null,
+   "text_sha256": "832fcbc4be70f5f458d8ee0a0b334eb73ef25f3b31f8525e5212fa521aa77172",
+   "true_peak": -2.4,
+   "voice_id": "Dj7pgiuloVNRtSboSnjm"
+  },
   "AU-b7677f34161a": {
    "bytes": 90740,
    "chars": 88,
@@ -33141,6 +33429,24 @@
    "site_r2_key": null,
    "text_sha256": "8f0217043c62b6e1e0a37affdd6b2d0b98aebf5243b98bf76855c28350bb5694",
    "true_peak": -1.93,
+   "voice_id": "Dj7pgiuloVNRtSboSnjm"
+  },
+  "AU-b773d417a673": {
+   "bytes": 139223,
+   "chars": 118,
+   "duration_s": 8.64,
+   "file": "clips/1914bdf01be68397.mp3",
+   "generated": "2026-12-22T16:41:20",
+   "id": "AU-b773d417a673",
+   "kind": "chant_verse",
+   "label": "Chant verse: Al-le-LOO-ya, al-le-LOO-ya. The light of your face has been signed upon us, and you have given gladness to our hearts.",
+   "lufs": -19.58,
+   "model_id": "eleven_v4",
+   "sha256": "1914bdf01be6839769a760c5d0c18af7bf210db59be52d067f727ccac8835f13",
+   "site_prompt_generation": null,
+   "site_r2_key": null,
+   "text_sha256": "8d97bf9e82d6eccce034287962e661cc2c4eb310fb28ef8b169ee38ca1c3e59b",
+   "true_peak": -2.48,
    "voice_id": "Dj7pgiuloVNRtSboSnjm"
   },
   "AU-b776799f02e0": {
@@ -33573,6 +33879,24 @@
    "site_r2_key": null,
    "text_sha256": "0f5d20dcdfff7a0e10783e1dda0af654e975beca043a5b06f4fbbcb5e55ed700",
    "true_peak": -1.9,
+   "voice_id": "Dj7pgiuloVNRtSboSnjm"
+  },
+  "AU-bb869cd1b306": {
+   "bytes": 217381,
+   "chars": 183,
+   "duration_s": 13.52,
+   "file": "clips/7aeb6b5c97babf5a.mp3",
+   "generated": "2026-12-22T16:41:24",
+   "id": "AU-bb869cd1b306",
+   "kind": "chant_verse",
+   "label": "Chant verse: Worship the Lord with gladness; come into his presence with singing. Know that the Lord is God. It is he that made us, a",
+   "lufs": -19.6,
+   "model_id": "eleven_v4",
+   "sha256": "7aeb6b5c97babf5a2e5446349a343ad6e9263f290263edd0fd062fd7f2e6fe1d",
+   "site_prompt_generation": null,
+   "site_r2_key": null,
+   "text_sha256": "03253152ebee4e278a191de386ae5ad6d189698aa669a56cd5939bd3e7ed0bf8",
+   "true_peak": -1.93,
    "voice_id": "Dj7pgiuloVNRtSboSnjm"
   },
   "AU-bbb6eb4cdaea": {
@@ -35033,6 +35357,24 @@
    "true_peak": -1.67,
    "voice_id": "Dj7pgiuloVNRtSboSnjm"
   },
+  "AU-c8a04562081c": {
+   "bytes": 245385,
+   "chars": 199,
+   "duration_s": 15.28,
+   "file": "clips/3231f098055b5e35.mp3",
+   "generated": "2026-12-22T16:41:29",
+   "id": "AU-c8a04562081c",
+   "kind": "chant_verse",
+   "label": "Chant verse: Al-le-LOO-ya, al-le-LOO-ya. Yours are the heavens, and yours is the earth; you established the world and its fullness; t",
+   "lufs": -19.62,
+   "model_id": "eleven_v4",
+   "sha256": "3231f098055b5e35575c81b01d6c638455aa54b78d5694eef5c906cbbc5b9975",
+   "site_prompt_generation": null,
+   "site_r2_key": null,
+   "text_sha256": "b339d3faf39f0ce45d46ecfc1c71e08c88a197b59acc00f0bed9fa52f1d5f335",
+   "true_peak": -1.82,
+   "voice_id": "Dj7pgiuloVNRtSboSnjm"
+  },
   "AU-c8ac62f97916": {
    "bytes": 140477,
    "chars": 97,
@@ -35211,6 +35553,24 @@
    "site_r2_key": null,
    "text_sha256": "ba55bbd736362a42c338c33a513a5685f4129def8006166e9229d3baddb43d07",
    "true_peak": -1.89,
+   "voice_id": "Dj7pgiuloVNRtSboSnjm"
+  },
+  "AU-c9ff42306f48": {
+   "bytes": 91994,
+   "chars": 90,
+   "duration_s": 5.68,
+   "file": "clips/e882e8ab52f16012.mp3",
+   "generated": "2026-12-22T16:41:31",
+   "id": "AU-c9ff42306f48",
+   "kind": "chant_verse",
+   "label": "Chant verse: The light of your face has been signed upon us, and you have given gladness to our hearts.",
+   "lufs": -19.6,
+   "model_id": "eleven_v4",
+   "sha256": "e882e8ab52f160127512979e7295eeb0db2c51ba40730937674e198a90bfeb18",
+   "site_prompt_generation": null,
+   "site_r2_key": null,
+   "text_sha256": "f09b7580bcb9c1f1ff779462853126f79c8fe5730daabf4a1733ae20c37333df",
+   "true_peak": -2.74,
    "voice_id": "Dj7pgiuloVNRtSboSnjm"
   },
   "AU-ca050fc9e344": {
@@ -36435,6 +36795,24 @@
    "site_r2_key": "tts-cache/rsv-passage/el-f403b8d9fdecb876c18d87748849a622c5bf9178d71ce5207dba1c9f9cb13c70.mp3",
    "text_sha256": "045b69fb6e451419fe698722721ee05338a0c2a215bfa62b4858fc0c28478e12",
    "true_peak": -1.8,
+   "voice_id": "Dj7pgiuloVNRtSboSnjm"
+  },
+  "AU-d3b305f56533": {
+   "bytes": 134207,
+   "chars": 104,
+   "duration_s": 8.32,
+   "file": "clips/1e9f956f85b882d5.mp3",
+   "generated": "2026-12-22T16:41:34",
+   "id": "AU-d3b305f56533",
+   "kind": "chant_verse",
+   "label": "Chant verse: Al-le-LOO-ya, al-le-LOO-ya. And he came to her and said, “Greetings, favored one! The Lord is with you.”",
+   "lufs": -19.61,
+   "model_id": "eleven_v4",
+   "sha256": "1e9f956f85b882d56faab7d3887e684a1bc88c06b2786fe5dcaad5981bd90e14",
+   "site_prompt_generation": null,
+   "site_r2_key": null,
+   "text_sha256": "552639916456f6804eced5271f3c16a2b436ebfc379c1e17d1204c7c784bf6ba",
+   "true_peak": -1.9,
    "voice_id": "Dj7pgiuloVNRtSboSnjm"
   },
   "AU-d3c5fcc4744b": {
@@ -37949,6 +38327,24 @@
    "true_peak": -1.93,
    "voice_id": "Dj7pgiuloVNRtSboSnjm"
   },
+  "AU-e286a3323362": {
+   "bytes": 114981,
+   "chars": 97,
+   "duration_s": 7.12,
+   "file": "clips/e10917118471d429.mp3",
+   "generated": "2026-12-22T16:41:37",
+   "id": "AU-e286a3323362",
+   "kind": "chant_verse",
+   "label": "Chant verse: Al-le-LOO-ya, al-le-LOO-ya. Will you not revive us again, so that your people may rejoice in you?",
+   "lufs": -19.59,
+   "model_id": "eleven_v4",
+   "sha256": "e10917118471d4293db5bcde0b35e1ad11802b833e2c8e09c37d20c8b294b04d",
+   "site_prompt_generation": null,
+   "site_r2_key": null,
+   "text_sha256": "f443d24e05c2528a4eec8306e22b3b365212fc8ebae16d3463c8f8cc0f660726",
+   "true_peak": -1.97,
+   "voice_id": "Dj7pgiuloVNRtSboSnjm"
+  },
   "AU-e2cc25942d18": {
    "bytes": 91994,
    "chars": 79,
@@ -39371,6 +39767,24 @@
    "true_peak": -1.9,
    "voice_id": "Dj7pgiuloVNRtSboSnjm"
   },
+  "AU-ef083208a4ba": {
+   "bytes": 158449,
+   "chars": 124,
+   "duration_s": 9.84,
+   "file": "clips/6b80a7fbb2b75a06.mp3",
+   "generated": "2026-12-22T16:41:40",
+   "id": "AU-ef083208a4ba",
+   "kind": "chant_verse",
+   "label": "Chant verse: Al-le-LOO-ya, al-le-LOO-ya. Rise up, O Lord, and go to your resting place, you and the ark of the covenant of your holin",
+   "lufs": -19.63,
+   "model_id": "eleven_v4",
+   "sha256": "6b80a7fbb2b75a06aa572eb4e53a1f54c2301262b9ae343bb30b53d867cb0ef6",
+   "site_prompt_generation": null,
+   "site_r2_key": null,
+   "text_sha256": "c973e25d5b3243f9725900573ea6e6560df8a5928254eeefb6f87051808338e2",
+   "true_peak": -1.42,
+   "voice_id": "Dj7pgiuloVNRtSboSnjm"
+  },
   "AU-ef2b30944f24": {
    "bytes": 194394,
    "chars": 167,
@@ -40667,6 +41081,24 @@
    "true_peak": -1.94,
    "voice_id": "Dj7pgiuloVNRtSboSnjm"
   },
+  "AU-fa29ed0f34ad": {
+   "bytes": 150926,
+   "chars": 113,
+   "duration_s": 9.36,
+   "file": "clips/98e160d6d60581ab.mp3",
+   "generated": "2026-12-22T16:41:43",
+   "id": "AU-fa29ed0f34ad",
+   "kind": "chant_verse",
+   "label": "Chant verse: Al-le-LOO-ya, al-le-LOO-ya. The north and the south—you created them; Tabor and Hermon joyously praise your name.",
+   "lufs": -19.59,
+   "model_id": "eleven_v4",
+   "sha256": "98e160d6d60581abfcc2fe879566d2d5813ff9a6109a49b1ea7efbf2b46d7b23",
+   "site_prompt_generation": null,
+   "site_r2_key": null,
+   "text_sha256": "7519b5ba1976d641d523508ba34a49e580f9b9ad96cba53dfad3d577ba51b244",
+   "true_peak": -1.89,
+   "voice_id": "Dj7pgiuloVNRtSboSnjm"
+  },
   "AU-fa3b50106d4d": {
    "bytes": 97009,
    "chars": 82,
@@ -41350,24 +41782,6 @@
    "text_sha256": "a56c2b3ae7e9b19ef16099b0d7ac908cb0fdc677d81814f664afa8bf8cfdb6dd",
    "true_peak": -2.23,
    "voice_id": "Dj7pgiuloVNRtSboSnjm"
-  },
-  "AU-9454d1c66afd": {
-   "id": "AU-9454d1c66afd",
-   "file": "clips/747aeab7d9dca275.mp3",
-   "sha256": "747aeab7d9dca275c0faaeff6fdfca6c5ca896a2f853388fecef83f03dc97d9b",
-   "bytes": 145910,
-   "duration_s": 9.04,
-   "kind": "chant_verse",
-   "label": "Chant verse: Let the faithful exult in glory; let them sing for joy on their couches. Let the high praises of God be in their throats",
-   "chars": 121,
-   "text_sha256": "500a02a2dc6b59a04f81c312b4a178161dfebb794dcd9f5161a59f7796117128",
-   "site_r2_key": null,
-   "site_prompt_generation": null,
-   "lufs": -19.62,
-   "true_peak": -1.91,
-   "voice_id": "Dj7pgiuloVNRtSboSnjm",
-   "model_id": "eleven_v4",
-   "generated": "2026-12-10T11:07:12"
   }
  },
  "coverage": {
@@ -41377,7 +41791,7 @@
   "note": "chapter-and-verse announcement clips are intentionally not published (owner decision 2026-10-25)",
   "with_intro_clip": 2490
  },
- "generated": "2026-11-30T11:32:52",
+ "generated": "2026-12-22T16:42:15",
  "gospel_captions": [
   "AU-0260cc85db42",
   "AU-02edaa34423b",
@@ -41522,6 +41936,6 @@
   "AU-ff442fa4eece"
  ],
  "schema": "liturgical-audio/1.0",
- "total_bytes": 478195952,
+ "total_bytes": 481972356,
  "voice_id": "Dj7pgiuloVNRtSboSnjm"
 }
